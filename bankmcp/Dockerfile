@@ -1,7 +1,7 @@
 # The upstream prebuilt image, used as-is. Pinned by digest because the server
 # holds a bank key; Renovate proposes new versions (read upstream's changes
 # before merging).
-FROM ghcr.io/noskillish/bankmcp:0.1.15@sha256:938b951ca55b7ef36a119f80e64ce4786835fa8d3e3b19a7b07fe273ee667099
+FROM ghcr.io/noskillish/bankmcp:0.1.16@sha256:3bd0416e9aa6c651e408d125374abb7d69e85a334c6b0f6f77ae2299eb630d4d
 
 ARG BUILD_VERSION
 ARG BUILD_ARCH
