@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Update ghcr.io/noskillish/bankmcp Docker tag to v0.1.16
+
 ## 1.0.0
 
 - Moved from the local app (`/addons/bankmcp`) to the `bjorngadde/home-assistant-apps`
